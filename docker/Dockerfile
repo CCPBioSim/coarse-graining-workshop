@@ -25,7 +25,7 @@ RUN pip install --no-cache-dir \
     alphashape==1.3.1 \
     click==8.5.1 \
     click-log==0.4.0 \
-    coby==1.0.15 \
+    coby==1.0.17 \
     pbr==7.1.3 \
     rtree==1.4.1 \
     shapely==2.2.0 \
